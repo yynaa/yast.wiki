@@ -1,23 +1,21 @@
-# Contributing
-
 *last updated for `yast` 0.1.0, `yasle` 0.1.0, `yast-core` 0.1.0, `yast-windows` 0.1.0*
 
-## General architecture and rationale
+# General architecture and rationale
 
-### `yast-core`
+## `yast-core`
 
 `yast-core` contains most of the code, whether it be Lua contexts, Layout logic, or default components/libs initialization.  
 The rationale behind `yast-core` isn't that it needs to be used by other programs (else it would be published) but rather that all of YASX uses it.
 
-### `yast`
+## `yast`
 
 `yast` is the main timer app.
 
-### `yasle`
+## `yasle`
 
 `yasle` is the main layout editor app.
 
-### `yast-windows`
+## `yast-windows`
 
 `yast-windows` is the crate responsible for making hotkeys work correctly on Windows.
 

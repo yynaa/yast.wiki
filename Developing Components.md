@@ -1,16 +1,14 @@
-# Developing Components
-
 *last updated for `yast-core` 0.1.0*
 
 Components are the building blocks of YASX Layouts.  
 Many components come by default.
 
-## Setup
+# Setup
 
 You will need a Lua LSP, and the `yast.lua` file, located in `specs/`.  
 `yast.lua` contains all of the bindings for the YASX ecosystem.
 
-## Component Structure
+# Component Structure
 
 YASX looks at all .lua files in the `components/` directory, located in your [data folder](https://docs.rs/dirs/latest/dirs/fn.data_dir.html).  
 Each component MUST return a single table, that must look like this:

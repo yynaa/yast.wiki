@@ -1,5 +1,3 @@
-# Developing Libraries
-
 *last updated for `yast-core` 0.1.0*
 
 Libraries help all YASX components run.  
