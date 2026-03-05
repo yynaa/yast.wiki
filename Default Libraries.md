@@ -32,18 +32,17 @@ The time library handles timing method abstractions, formatting, information get
 
 You can use `format` and `format_delta` to transform any number into a time/delta.
 
-## Timing method abstractions
-
-Accessors hold the real time and the game time. This library gives a few functions to quickly work with accessors:
-- `current_timing_accessor` / `cta` outputs the time depending of the current timing method
-- `accessor_zero` creates a zeroed accessor
-- `accessor_or_zero` allows nullable accessors to have a default, which is zero
-- `accessor_add` adds two accessors
-- `accessor_sub` subs two accessors
-
 ## Information
 
-- `live_delta` returns the live delta; it's really simple isn't it
+- `current_time`
+- `live_delta`
+- `live_segment_delta`
+- `live_split_time`
+- `love_segment_time`
+- `sum_of_best`
+- `sum_of_worst`
+- `possible_time_save`
+- `total_possible_time_save`
 
 # `labeled.lua`
 

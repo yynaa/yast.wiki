@@ -1,4 +1,4 @@
-*last updated for `yast-core` 0.1.0*
+*last updated for `yast-core` 0.2.0*
 
 Components are the building blocks of YASX Layouts.  
 Many components come by default.
@@ -16,16 +16,16 @@ Each component MUST return a single table, that must look like this:
 ```lua
 return {
   -- the name of the component
-  ["name"] = "My Component",
+  name = "My Component",
   -- the author; hello, this is you!
-  ["author"] = "Me",
+  author = "Me",
   -- the settings factory for your component
-  ["settings"] = 
+  settings = 
     function()
       return settings_factory()
     end,
   -- what gets rendered on the screen
-  ["widget"] =
+  widget =
     function()
       return widgets.space():into()
     end
